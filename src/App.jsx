@@ -32,6 +32,10 @@ const AnimatedRoutes = () => {
             </PageTransition>
           }
         />
+
+        {/* changes done */}
+
+
         <Route
           path="/accommodations"
           element={
@@ -40,6 +44,9 @@ const AnimatedRoutes = () => {
             </PageTransition>
           }
         />
+
+        {/* cahnges done in this route also  */}
+        
         <Route
           path="/property/:id"
           element={
